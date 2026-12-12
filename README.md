@@ -51,3 +51,7 @@ npm run preview
 - JavaScript kaynakları `node --check` ile kontrol edildi. Chromium'da yerel dosyaların HTML/CSS/JS ve görselleri belleğe alınarak 320/390/768/1024/1440 px ana sayfa, hizmet ve iletişim taşma testleri; mobil menü, hero ileri/geri, teklif oluşturma ve harita iframe oluşturma kontrolleri başarılı.
 - Ortam npm registry DNS erişimine izin vermedi. Teslimdeki statik HTML, mevcut yerel React 16 tarayıcı sürümüyle aynı bileşenlerden üretildi ve standart build betiğinin metadata/sitemap mantığı kullanıldı. Paket React 19.2.0 ve ReactDOM Server standart build yapılandırmasını içerir, ancak bu sürümün npm install/build komutu burada doğrulanamadı. Gerçek yayın öncesi kendi bilgisayarınızda çalıştırın.
 - Canlı alan adı, Google Haritalar'daki tam pin, WhatsApp hesabı, gerçek ağ performansı ve Google indeksi ölçülmedi. Yerel yapısal testler Lighthouse/Google sıralaması garantisi değildir.
+
+## SEO V2 güncellemesi
+
+62 içerik sayfası (önceki 54 adres + 8 hesaplama merkezi/araç adresi). `src/roof-tools.mjs` araç açıklamalarını, `public/roof-math.mjs` hesaplama mantığını, `public/roof-calculator.mjs` etkileşimi içerir. `npm run check` hesaplama testlerini de çalıştırır. Araçlar fiyat verisi depolamaz; fiyat girdileri kullanıcıya aittir. Mevcut tasarım, firma iletişim bilgileri ve yayın iş akışı korunur.

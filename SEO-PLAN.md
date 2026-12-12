@@ -46,3 +46,10 @@ Resmî kaynaklar:
 - https://developers.google.com/search/docs/essentials/spam-policies
 - https://developers.google.com/search/docs/appearance/page-experience
 - https://developers.google.com/search/docs/appearance/structured-data/sd-policies
+
+## SEO V2 — çatı hesaplama araçları
+
+- `/hesaplama-araclari/` ve yedi bağımsız araç: çatı alanı, eğimi, maliyeti, çelik çatı maliyeti, kaplama miktarı, yenileme ve işçilik maliyeti.
+- Ana hizmet sayfalarında ilgili araçlara ve diğer hizmetlere bağlantılar. Mevcut 54 URL korunur. Yeni araçlar sitemap'e otomatik eklenir.
+- Hesaplama örnekleri piyasa fiyatı değildir. Gerçek birim bedelleri kullanıcı girer; statik hesap, güvenli kesit/tonaj veya bağlayıcı teklif üretilmez.
+- Gerçek proje referansları, onaylı fotoğraflar ve doğrulanmış kurumsal bilgiler firma yetkilisinden temin edilmelidir.

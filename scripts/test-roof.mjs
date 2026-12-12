@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {calculate} from '../public/roof-math.mjs';
+const last=(k,v)=>calculate(k,v).at(-1)[1];
+assert(Math.abs(last('cati-alani',{length:12,width:8,angle:30})-110.8512516844)<.0001);
+assert.equal(calculate('cati-egimi',{run:4,rise:2})[0][1],50);
+assert.equal(last('cati-maliyeti',{area:100,material:1200,labor:600,other:5000}),185000);
+assert.equal(last('celik-cati',{tons:10,area:150,steel:30000,mount:5000,cover:500,other:10000}),435000);
+assert.equal(last('cati-kaplama',{area:100,waste:5,effective:2}),53);
+assert.equal(last('cati-yenileme',{area:100,remove:200,material:900,labor:400,other:5000}),155000);
+assert.equal(last('cati-isciligi',{area:100,labor:600,other:3000}),63000);
+assert.throws(()=>last('cati-alani',{length:0,width:8,angle:30}));
+assert.throws(()=>last('cati-alani',{length:12,width:8,angle:90}));
+assert.throws(()=>last('cati-kaplama',{area:100,waste:101,effective:2}));
+assert.throws(()=>last('cati-maliyeti',{area:100,material:'',labor:600,other:5000}));
+console.log('OK: 7 hesaplama ve 4 gecersiz girdi testi.');
